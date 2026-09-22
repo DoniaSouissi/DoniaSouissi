@@ -64,22 +64,21 @@ seeking    : AI Engineering & Data Science Internships
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:780567,50:A71BC2,100:7A0EB0" width="80%"/>
 
-<br/><br/>
+<br/>
 
 
 ### `> connect.with_me()`
 
-<br/>
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Site-d946ef?style=for-the-badge&logo=vercel&logoColor=white)](https://donia-souissi-portfolio.netlify.app/)
+
+&nbsp;
+[![Email](https://img.shields.io/badge/Email-Reach%20Out-f472b6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:donia.souissi.contact@gmail.com)
+&nbsp;
+[![Resume](https://img.shields.io/badge/Resume-Download-c026d3?style=for-the-badge&logo=readdotcv&logoColor=white)](https://drive.google.com/file/d/1OTtUtmlWOCKInKYDJlUl8PLd9e3CEAJv/view?usp=sharing)
+
+&nbsp;
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Donia%20Souissi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/donia-souissi/)
-&nbsp;
-[![Email](https://img.shields.io/badge/Email-Reach%20Out-f472b6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:souissidonia13@gmail.com)
-&nbsp;
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-a855f7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DoniaSouissi)
-
-<br/>
-
-
 
 </div>
 
